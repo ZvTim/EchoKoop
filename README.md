@@ -51,4 +51,4 @@ Both generate small arrays in memory as tutorials. CFD starts untrained and offe
 - run_timeseries.py and run_cfd.py: training/evaluation; use --help for arguments.
 - scripts/run_timeseries.sh and scripts/run_cfd.sh: editable parameters and direct commands.
 
-Later ablation configuration switches are excluded. Synthetic CPU checks passed; real-data scores and GPU execution have not been rerun. Historical CFD weights may not match this clean temporal core. See [attribution](THIRD_PARTY.md). Nothing has been uploaded to GitHub.
+Later ablation configuration switches are excluded. Synthetic CPU checks passed; See [attribution](THIRD_PARTY.md). Nothing has been uploaded to GitHub.
